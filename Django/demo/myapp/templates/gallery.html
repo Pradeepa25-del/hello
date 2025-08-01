@@ -1,0 +1,6 @@
+<h2>Gallery</h2>
+{% for photo in photos %}
+    <h3>{{ photo.title }}</h3>
+    <img src="{{ photo.image.url }}" width="200">
+     <p>URL: {{ photo.image.url }}</p> 
+{% endfor %}

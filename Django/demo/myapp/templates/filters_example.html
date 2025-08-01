@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Template Filters Example</title>
+</head>
+<body>
+
+    <h2>Template Filters Demo</h2>
+    <p>Original name: {{ name }}</p>
+    <p>Uppercase: {{ name|upper }}</p>
+    <p>Lowercase: {{ name|lower }}</p>
+    <p>First letter capital: {{ name|capfirst }}</p>
+    <p>Length of name: {{ name|length }}</p>
+    <hr>
+    <p>Message: {{ message }}</p>
+    <p>Title-cased Message: {{ message|title }}</p>
+    <p>Word count in message: {{ message|wordcount }}</p>
+    <hr>
+    <h3>Items in List:</h3>
+    <ul>
+        {% for item in items %}
+            <li>{{ item|upper }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
